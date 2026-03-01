@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neon Casino FULL</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="welcome">
+<h1 class="title">NEON CASINO</h1>
+<input type="text" id="nickname" placeholder="Нікнейм">
+<button onclick="startGame()">Старт +3000₴</button>
+</div>
+
+<div id="casino" class="hidden">
+
+<header>
+Гравець: <span id="playerName"></span> |
+Баланс: <span id="balance"></span>₴
+<button onclick="logout()">Вихід</button>
+</header>
+
+<nav>
+<button onclick="showGame('slots')">🎰 Slots</button>
+<button onclick="showGame('roulette')">🎡 Roulette</button>
+<button onclick="showGame('blackjack')">🃏 Blackjack</button>
+<button onclick="showGame('leaderboard')">🏆 Leaderboard</button>
+</nav>
+
+<!-- SLOTS -->
+<section id="slots" class="game hidden">
+<h2>🎰 Slots</h2>
+<input type="number" id="slotBet" placeholder="Ставка">
+<div id="slotReels">🍒 🍋 🍉</div>
+<button onclick="spinSlots()">SPIN</button>
+<p id="slotResult"></p>
+</section>
+
+<!-- ROULETTE -->
+<section id="roulette" class="game hidden">
+<h2>🎡 Європейська рулетка</h2>
+<input type="number" id="rouletteBet" placeholder="Ставка">
+<button class="red" onclick="spinRoulette('red')">Червоне</button>
+<button class="black" onclick="spinRoulette('black')">Чорне</button>
+<div id="wheel">🎡</div>
+<p id="rouletteResult"></p>
+</section>
+
+<!-- BLACKJACK -->
+<section id="blackjack" class="game hidden">
+<h2>🃏 Blackjack</h2>
+<input type="number" id="bjBet" placeholder="Ставка">
+<button onclick="startBlackjack()">Start</button>
+<button onclick="hit()">Hit</button>
+<button onclick="stand()">Stand</button>
+<p id="bjResult"></p>
+</section>
+
+<!-- LEADERBOARD -->
+<section id="leaderboard" class="game hidden">
+<h2>🏆 Leaderboard</h2>
+<ol id="board"></ol>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

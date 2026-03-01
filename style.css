@@ -1,0 +1,63 @@
+body{
+background: radial-gradient(circle,#0f0c29,#000);
+color:white;
+text-align:center;
+font-family:Arial;
+}
+.title{
+font-size:48px;
+color:#0ff;
+text-shadow:0 0 20px #0ff;
+}
+button{
+padding:10px 20px;
+margin:5px;
+background:#111;
+color:#0ff;
+border:1px solid #0ff;
+cursor:pointer;
+transition:.3s;
+}
+button:hover{background:#0ff;color:black;}
+.red{background:#300;border:1px solid red;color:red;}
+.black{background:#111;border:1px solid #555;color:white;}
+#wheel{font-size:60px;margin:20px;transition:transform 3s;}
+#slotReels{font-size:50px;margin:20px;}
+.hidden{display:none;}
+
+/* === SLOT SHAKE ANIMATION === */
+@keyframes shake {
+  0% { transform: translateX(0); }
+  20% { transform: translateX(-10px); }
+  40% { transform: translateX(10px); }
+  60% { transform: translateX(-10px); }
+  80% { transform: translateX(10px); }
+  100% { transform: translateX(0); }
+}
+
+.shake {
+  animation: shake 0.5s;
+}
+
+.game {
+  min-height: 500px;
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+  transition: background 0.5s;
+}
+
+/* === BACKGROUND CONTROLS === */
+.bg-controls {
+  margin-top: 15px;
+}
+
+.bg-controls input {
+  margin: 5px 0;
+  padding: 5px;
+}
+
+.bg-controls button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
