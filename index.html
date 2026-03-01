@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Neon Casino FULL</title>
+<title>Casino</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,18 +23,18 @@
 </header>
 
 <nav>
-<button onclick="showGame('slots')">🎰 Slots</button>
-<button onclick="showGame('roulette')">🎡 Roulette</button>
-<button onclick="showGame('blackjack')">🃏 Blackjack</button>
-<button onclick="showGame('leaderboard')">🏆 Leaderboard</button>
+<button onclick="showGame('slots')">🎰 Слоти</button>
+<button onclick="showGame('roulette')">🎡 Рулетка</button>
+<button onclick="showGame('blackjack')">🃏 Блек Джек</button>
+<button onclick="showGame('leaderboard')">🏆 Дошка лідерів</button>
 </nav>
 
 <!-- SLOTS -->
 <section id="slots" class="game hidden">
-<h2>🎰 Slots</h2>
+<h2>🎰 Слоти</h2>
 <input type="number" id="slotBet" placeholder="Ставка">
 <div id="slotReels">🍒 🍋 🍉</div>
-<button onclick="spinSlots()">SPIN</button>
+<button onclick="spinSlots()">Крутити</button>
 <p id="slotResult"></p>
 </section>
 
@@ -50,17 +50,17 @@
 
 <!-- BLACKJACK -->
 <section id="blackjack" class="game hidden">
-<h2>🃏 Blackjack</h2>
+<h2>🃏 Блек Джек</h2>
 <input type="number" id="bjBet" placeholder="Ставка">
-<button onclick="startBlackjack()">Start</button>
-<button onclick="hit()">Hit</button>
-<button onclick="stand()">Stand</button>
+<button onclick="startBlackjack()">Почати</button>
+<button onclick="hit()">Взяти</button>
+<button onclick="stand()">Пасс</button>
 <p id="bjResult"></p>
 </section>
 
 <!-- LEADERBOARD -->
 <section id="leaderboard" class="game hidden">
-<h2>🏆 Leaderboard</h2>
+<h2>🏆 Дошка лідерів</h2>
 <ol id="board"></ol>
 </section>
 

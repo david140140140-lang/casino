@@ -2,7 +2,7 @@ body{
 background: radial-gradient(circle,#0f0c29,#000);
 color:white;
 text-align:center;
-font-family:Arial;
+font-family:Fantasy;
 }
 .title{
 font-size:48px;
@@ -18,12 +18,15 @@ border:1px solid #0ff;
 cursor:pointer;
 transition:.3s;
 }
+
 button:hover{background:#0ff;color:black;}
 .red{background:#300;border:1px solid red;color:red;}
 .black{background:#111;border:1px solid #555;color:white;}
 #wheel{font-size:60px;margin:20px;transition:transform 3s;}
 #slotReels{font-size:50px;margin:20px;}
 .hidden{display:none;}
+
+
 
 /* === SLOT SHAKE ANIMATION === */
 @keyframes shake {
@@ -49,7 +52,7 @@ button:hover{background:#0ff;color:black;}
 
 /* === BACKGROUND CONTROLS === */
 .bg-controls {
-  margin-top: 15px;
+  margin-top: 20px;
 }
 
 .bg-controls input {
@@ -60,4 +63,55 @@ button:hover{background:#0ff;color:black;}
 .bg-controls button {
   padding: 5px 10px;
   cursor: pointer;
+}
+
+
+nav button {
+  padding: 12px 40px;
+  border-radius: 50px;
+}
+
+nav {
+  margin-top: 40px;
+}
+
+
+
+
+/* === НЕОНОВІ ОВАЛЬНІ КНОПКИ === */
+
+button {
+  padding: 12px 40px;
+  border-radius: 50px;
+  background: transparent;
+  color: #00f7ff;
+  border: 2px solid #00f7ff;
+  cursor: pointer;
+  transition: 0.3s ease;
+  
+  /* неонове світіння */
+  box-shadow: 0 0 8px #00f7ff,
+              0 0 16px #00f7ff,
+              0 0 24px #00f7ff;
+}
+
+button:hover {
+  background: #00f7ff;
+  color: black;
+  box-shadow: 0 0 15px #00f7ff,
+              0 0 30px #00f7ff,
+              0 0 45px #00f7ff;
+}
+
+
+
+
+/* === ЦЕНТРУВАННЯ ТІЛЬКИ ІГОР === */
+
+#slots,
+#roulette,
+#blackjack {
+  max-width: 600px;     /* ширина блоку */
+  margin: 60px auto;    /* по центру по горизонталі */
+  text-align: center;   /* текст по центру */
 }
